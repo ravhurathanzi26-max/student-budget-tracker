@@ -1,0 +1,75 @@
+/* --- Updated CSS for full-screen layout --- */
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #f0f2f5;
+    color: #333;
+    transition: 0.3s;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body.dark-mode { background: #181a1b; color: #f5f5f5; }
+
+.sidebar {
+    width: 220px;
+    background: #6C63FF;
+    color: #fff;
+    flex-shrink: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+    padding: 30px;
+    margin-left: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* ensures cards stack with consistent spacing */
+    min-height: 100vh; /* forces full height */
+}
+
+.summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+.summary div {
+    flex: 1 1 180px; /* flexible width for cards */
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .summary div { background: #242526; color: #fff; }
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    flex-shrink: 0;
+}
+
+body.dark-mode .card { background: #242526; color: #fff; }
+
+/* Make tables responsive and full width */
+.card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.card table th, .card table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.card table th { background: #6C63FF; color: #fff; }
