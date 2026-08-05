@@ -1,4 +1,5 @@
 config.php
 db_connect.php
 *.sql
-.envtcpdf/
+.env
+tcpdf/
