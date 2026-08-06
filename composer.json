@@ -1,0 +1,7 @@
+{
+  "name": "ravhurathanzi26/student-budget-tracker",
+  "description": "Student Budget Tracker",
+  "require": {
+    "php": "^8.2"
+  }
+}
