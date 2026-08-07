@@ -2,17 +2,19 @@
 
 mysqli_report(MYSQLI_REPORT_OFF);
 
-$host = getenv("DB_HOST");
-$user = getenv("DB_USER");
-$password = getenv("DB_PASS");
-$database = getenv("DB_NAME");
-$port = getenv("DB_PORT");
+$host = getenv("mysql-150ccb7f-studentbudgettracker.h.aivencloud.com");
+$user = getenv("avnadmin");
+$password = getenv("AVNS_OT8F6I2RUXnDGwBYSct");
+$database = getenv("defaultdb");
+$port = getenv("14321");
 
 $ca_cert = __DIR__ . "/ca.pem";
 
-
 $conn = mysqli_init();
 
+if (!$conn) {
+    die("MySQL initialization failed");
+}
 
 mysqli_ssl_set(
     $conn,
@@ -23,8 +25,7 @@ mysqli_ssl_set(
     NULL
 );
 
-
-if (!mysqli_real_connect(
+$success = mysqli_real_connect(
     $conn,
     $host,
     $user,
@@ -33,12 +34,11 @@ if (!mysqli_real_connect(
     $port,
     NULL,
     MYSQLI_CLIENT_SSL
-)) {
+);
 
+if (!$success) {
     die("Database connection failed: " . mysqli_connect_error());
-
 }
-
 
 $conn->set_charset("utf8mb4");
 
