@@ -2,11 +2,11 @@
 
 mysqli_report(MYSQLI_REPORT_OFF);
 
-$host = getenv("mysql-150ccb7f-studentbudgettracker.h.aivencloud.com");
-$user = getenv("avnadmin");
-$password = getenv("AVNS_OT8F6I2RUXnDGwBYSct");
-$database = getenv("defaultdb");
-$port = getenv("14321");
+$host = "mysql-150ccb7f-studentbudgettracker.h.aivencloud.com";
+$user = "avnadmin";
+$password = "AVNS_OT8F6I2RUXnDGwBYSct";
+$database = "defaultdb";
+$port = 14321;
 
 $ca_cert = __DIR__ . "/ca.pem";
 
